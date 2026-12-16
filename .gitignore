@@ -1,0 +1,62 @@
+# Local environments, build products, editor state and credentials
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+.coverage*
+htmlcov/
+build/
+dist/
+*.egg-info/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.log
+*.tmp
+*.bak
+*.swp
+*~
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+credentials*
+secrets*
+.netrc
+
+# Data and historical snapshots stay local, including file-level inventories.
+/data/
+/baseline_v*/
+# Local originals and all generated research artifacts stay private.
+# Includes weights embedded in JSON, run logs, per-trial files and plots.
+/.local-history/
+/models*/
+/results*/
+*.zip
+*.dat
+*.csv
+*.parquet
+*.npy
+*.npz
+*.bin
+*.pkl
+*.joblib
+*.onnx
+*.h5
+*.pt
+*.pth
+*.tflite
+*.ipynb
+
+# Historical guides link into the private deliveries. Use docs/reproduction.md.
+/phase*/README.md
+/external4/README.md
+

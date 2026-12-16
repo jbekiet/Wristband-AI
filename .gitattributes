@@ -1,0 +1,11 @@
+* text=auto eol=lf
+# Preserve historical bytes (including mixed endings) for research locks.
+*.py -text !eol
+**/PROTOCOL.md -text !eol
+requirements*.txt -text !eol
+publication/*.py text eol=lf
+*.joblib binary
+*.zip binary
+*.npz binary
+*.bin binary
+*.png binary
