@@ -53,6 +53,14 @@ These are estimates for two inferences per second. Multiply–accumulate counts 
 
 The proposed prototype pairs an ESP32 with an MPU6050 accelerometer and gyroscope. Future work should benchmark both candidates against fixed baselines, measure memory, latency, power and sensor timing on the board, then evaluate locked procedures on independent wearers and continuous daily activity. [Limitations and validation plan](docs/limitations.md)
 
+## Phase 7.2 · What happens when sensor samples go missing?
+
+The [literature review](docs/literature-review.md) and [comparative benchmarks](docs/benchmarking.md) found no directly comparable external evaluation. Other teams have already demonstrated compact wrist detectors and on-device inference. The originality of the proposed study remains open.
+
+Under 1% random sample loss, holding one sample instead of resetting raised sensitivity from **36.43% to 85.45%** and recording FPR from **1.89% to 5.17%** in the 7-based development folds. The [research gap](docs/research-gap.md) is whether reset leaves the detector silent during a fall or changes how it classifies the motion it still sees. The [proposed validation study](docs/future-validation.md) would test both frozen designs on independent wrist recordings under random and consecutive losses. Its acceptance criteria are provisional. Phase 7.2 adds a review and study design only.
+
+[Scientific references](references.bib) · [AI assistance disclosure](docs/governance.md)
+
 ## Navigate and reproduce
 
 - [Study progression and unsuccessful approaches](docs/history.md) covers the baseline through Phase 7.
